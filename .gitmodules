@@ -1,0 +1,6 @@
+[submodule "Zeno/my-app"]
+	path = Zeno/my-app
+	url = https://github.com/Ajith-Anand-R/Codeathon_26.git
+[submodule "Codex Alpha/Zeno/my-app"]
+	path = Codex Alpha/Zeno/my-app
+	url = https://github.com/Ajith-Anand-R/Codeathon_26.git
